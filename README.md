@@ -25,7 +25,7 @@ I build web applications and automations, and publish tools I use in my own work
 
 ## Teaching
 
-- [Labs, tools and exams](https://pedrosatin.github.io/vitrine-material-didatico/) from my Software Engineering classes at UniCesumar.
+- [Labs, tools and an exam](https://pedrosatin.github.io/vitrine-material-didatico/) from my Software Engineering classes at UniCesumar.
 
 ## Client work
 
